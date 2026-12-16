@@ -315,11 +315,11 @@
 
   /* Lista compacta de servicios (variante de ritmo frente a las grillas de tarjetas) */
   .service-list{display:flex; flex-direction:column;}
-  .service-row{display:flex; align-items:flex-start; gap:16px; padding:16px 2px; border-bottom:1px solid var(--line);}
+  .service-row{display:flex; align-items:center; gap:16px; padding:16px 2px; border-bottom:1px solid var(--line);}
   .service-row:last-child{border-bottom:none;}
   .service-row .row-icon{
     flex-shrink:0; width:36px; height:36px; border-radius:50%; background:#fff; color:var(--primary);
-    border:2px solid var(--primary); display:flex; align-items:center; justify-content:center; margin-top:2px;
+    border:2px solid var(--primary); display:flex; align-items:center; justify-content:center;
   }
   .service-row .row-icon svg{width:18px; height:18px;}
   .service-row .row-text h4{font-family:'Figtree', sans-serif; font-weight:700; font-size:0.98rem; margin-bottom:3px;}
@@ -339,7 +339,7 @@
     border-radius:0; padding:30px 0;
     display:flex; justify-content:space-between; align-items:center; gap:24px; flex-wrap:wrap;
   }
-  .teaser-strip p{margin:0; flex:1 1 380px; max-width:640px; font-size:1.2rem; font-style:italic; color:var(--ink); font-family:'Newsreader', ui-serif, Georgia, serif; text-wrap:pretty;}
+  .teaser-strip p{margin:0; flex:1 1 380px; max-width:640px; font-size:1.15rem; font-style:normal; font-weight:400; color:var(--ink); font-family:'Figtree', sans-serif; text-wrap:pretty;}
   .teaser-strip .btn{flex-shrink:0;}
 
   /* Servicios tab: selector de perfil + acordeón */
