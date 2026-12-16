@@ -315,15 +315,20 @@
 
   /* Lista compacta de servicios (variante de ritmo frente a las grillas de tarjetas) */
   .service-list{display:flex; flex-direction:column;}
-  .service-row{display:flex; align-items:center; gap:16px; padding:16px 2px; border-bottom:1px solid var(--line);}
+  .service-row{
+    display:grid; grid-template-columns:36px 1fr; column-gap:16px; row-gap:4px;
+    padding:16px 2px; border-bottom:1px solid var(--line);
+  }
   .service-row:last-child{border-bottom:none;}
   .service-row .row-icon{
-    flex-shrink:0; width:36px; height:36px; border-radius:50%; background:#fff; color:var(--primary);
+    grid-column:1; grid-row:1; align-self:center; justify-self:center;
+    width:36px; height:36px; border-radius:50%; background:#fff; color:var(--primary);
     border:2px solid var(--primary); display:flex; align-items:center; justify-content:center;
   }
   .service-row .row-icon svg{width:18px; height:18px;}
-  .service-row .row-text h4{font-family:'Figtree', sans-serif; font-weight:700; font-size:0.98rem; margin-bottom:3px;}
-  .service-row .row-text p{color:var(--ink-soft); font-size:0.9rem;}
+  .service-row .row-text{display:contents;}
+  .service-row .row-text h4{grid-column:2; grid-row:1; align-self:center; font-family:'Figtree', sans-serif; font-weight:700; font-size:0.98rem;}
+  .service-row .row-text p{grid-column:2; grid-row:2; color:var(--ink-soft); font-size:0.9rem;}
 
   .contact-teaser{
     background:var(--primary); color:#fff; border-radius:var(--r-crisp); padding:36px;
@@ -570,7 +575,7 @@
             <span class="row-text"><h4>Contabilidad financiera y analítica</h4><p>Llevanza contable al día y análisis de qué parte de tu negocio es realmente rentable.</p></span>
           </div>
           <div class="service-row">
-            <span class="row-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8z"/><path d="M16.5 8a2.5 2.5 0 0 0 0-5C13 3 12 8 12 8z"/></svg></span>
+            <span class="row-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg></span>
             <span class="row-text"><h4>Subvenciones y ayudas</h4><p>Kit Digital, ayudas autonómicas y estatales, sin dejar pasar un plazo.</p></span>
           </div>
           <div class="service-row">
@@ -598,7 +603,7 @@
         <h3 class="mini-group-title">Particulares</h3>
         <div class="service-list">
           <div class="service-row">
-            <span class="row-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8z"/><path d="M16.5 8a2.5 2.5 0 0 0 0-5C13 3 12 8 12 8z"/></svg></span>
+            <span class="row-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg></span>
             <span class="row-text"><h4>Subvenciones y ayudas</h4><p>Ayudas públicas para vivienda, familia y formación, sin dejar pasar un plazo.</p></span>
           </div>
           <div class="service-row">
